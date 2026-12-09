@@ -1,9 +1,10 @@
 # EXP-2-Transfer-Characteristics-of-CE-Amplifier
-Aim:
+# Aim:
 To determine the Transistor characteristics of CE amplifier using LTspice.
-Apparatus Required:
+
+# Apparatus Required:
 LTspice Software
-Theory:
+# Theory:
 
 A BJT is a three terminal, two-junction semiconductor device in which the conduction is due to both the charge carriers. Hence it is a bipolar device. BJT is classified into two types - NPN and PNP. A PNP transistor consists of two P type regions with a layer of N type in between, while in an NPN transistor a layer of P is sandwiched between two N type regions. The transistor consists of three terminals emitter, collector and base. The emitter layer is the source of the charge carriers and it is heavily doped with moderate cross-sectional area. The collector collects the charge carriers and hence moderate doping and large cross sectional area. The base region acts a path for the movement of the charge carriers. In order to reduce the recombination of holes and electrons, the base region is lightly doped and is of hollow cross sectional area. Normally the transistor operates with the EB junction forward biased.
 Input Characteristics:
@@ -12,21 +13,24 @@ Output Characteristics:
 The output characteristic of a CE configuration is the variation of collector current (IC) with collector-emitter voltage (VCE) for a constant base current (IB).
 Procedure:
 
-Input Characteristics
+## Input Characteristics
 i) Connect the circuit as per the circuit diagram.
 ii) Set VCE to a particular value and vary VBE in regular intervals of steps and note down the corresponding IB reading. Repeat the above procedure for different values of VCE.
 iii) Plot the graph: VBE vs IB for a constant VCE.
-Output Characteristics
+## Output Characteristics
 i) Connect the circuit as per the circuit diagram.
 ii) Set IB and vary VCE in regular intervals of steps and note down the corresponding IC reading. Repeat the above procedure for different values of IB.
 iii) Plot the graph: VCE vs IC for a constant IB.
 
-circuit diagram:
+# Graph
 
+<img width="578" height="548" alt="image" src="https://github.com/user-attachments/assets/59e1694a-7780-4a15-b98c-9247c95cf990" />
 
-simulation result:
+# simulation result:
 
+<img width="565" height="727" alt="Screenshot 2026-12-09 180611" src="https://github.com/user-attachments/assets/30484288-59a5-47c9-a95e-f3ad1d10e1fa" />
 
-
-Result:
+# Result
 Thus the Transistor characteristics of CE amplifier was determined by simulation using LTspice.
+
+<img width="567" height="655" alt="image" src="https://github.com/user-attachments/assets/0cf0592c-40cb-4f86-b013-8c83aa2a5331" />
